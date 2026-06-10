@@ -1,0 +1,63 @@
+# Virtual Environments
+env/
+venv/
+.venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Python & Cache Files
+**/__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.cache/
+.ipynb_checkpoints/
+
+# Local Configurations & Credentials
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.env
+
+# Large Datasets & Model Artifacts
+# Exclude raw dataset HDF5 files
+data/Balanced_ICBHI.hdf5
+data/.cache/
+
+# Exclude training checkpoints
+checkpoints/
+
+# Exclude trained weights, scalers, and classes
+data/saved/
+
+# Exclude generated evaluation reports/matrices
+data/confusion_matrix/
+
+# Frontend Node & Build Directories
+node_modules/
+webapp/frontend/node_modules/
+webapp/frontend/dist/
+webapp/frontend/dist-ssr/
+webapp/frontend/.eslintcache
+webapp/frontend/*.local
+
+# DEs, Editors & OS Specific
+.vscode/
+!.vscode/extensions.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.DS_Store
+Thumbs.db
+desktop.ini
+log/
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*

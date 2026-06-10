@@ -1,0 +1,120 @@
+/* Minimalist, High-end CLI theme inspired by Vercel CLI / Claude Code */
+
+Screen {
+    background: #000000;
+    color: #A1A1AA;
+}
+
+#main_container {
+    padding: 2 4;
+}
+
+#header_panel {
+    height: 4;
+    margin-bottom: 2;
+}
+
+#title {
+    text-style: bold;
+    color: #FFFFFF;
+}
+
+#subtitle {
+    color: #71717A;
+}
+
+.section_title {
+    color: #71717A;
+    text-style: bold;
+    margin-bottom: 1;
+}
+
+#top_panel {
+    layout: horizontal;
+    height: 14;
+    margin-bottom: 2;
+}
+
+#sidebar {
+    width: 30%;
+    height: 100%;
+    margin-right: 2;
+    padding: 1 2;
+    border: solid #27272A;
+    background: #09090B;
+}
+
+#model_selector {
+    border: none;
+    background: #09090B;
+    margin-bottom: 1;
+}
+
+RadioSet:focus {
+    border: none;
+}
+
+RadioButton {
+    background: #09090B;
+    color: #71717A;
+}
+
+RadioButton.-on {
+    color: #FFFFFF;
+    text-style: bold;
+}
+
+RadioButton:hover {
+    color: #D4D4D8;
+}
+
+#run_btn {
+    width: 100%;
+    background: #FFFFFF;
+    color: #000000;
+    border: none;
+    text-style: bold;
+}
+
+#run_btn:hover {
+    background: #E4E4E7;
+}
+
+#run_btn:disabled {
+    background: #27272A;
+    color: #52525B;
+}
+
+#status_container {
+    width: 70%;
+    height: 100%;
+    padding: 1 2;
+    border: solid #27272A;
+    background: #09090B;
+}
+
+#status_label {
+    color: #FFFFFF;
+    text-style: bold;
+    margin-bottom: 2;
+    margin-top: 1;
+}
+
+ProgressBar {
+    height: 1;
+    margin-top: 1;
+}
+
+ProgressBar > .progress-bar--bar {
+    color: #FFFFFF;
+    background: #FFFFFF;
+}
+
+RichLog {
+    height: 1fr;
+    width: 100%;
+    border: solid #27272A;
+    background: #09090B;
+    color: #D4D4D8;
+    padding: 1 2;
+}
